@@ -1,0 +1,6 @@
+{
+  "name": "GOFIX – Tìm Thợ Nhanh",
+  "description": "Nền tảng kết nối khách hàng với thợ giỏi và đơn vị cung cấp dịch vụ địa phương uy tín tại Việt Nam.",
+  "requestFramePermissions": ["geolocation"],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
